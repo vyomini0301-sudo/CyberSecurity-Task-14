@@ -1,0 +1,11 @@
+# Linux Hardening Checklist
+
+- [x] Updated system packages
+- [x] Reviewed user accounts
+- [x] Disabled root SSH login
+- [x] Enabled firewall (UFW)
+- [x] Allowed only necessary ports
+- [x] Reviewed running services
+- [x] Checked open ports
+- [x] Verified file permissions
+- [x] Reviewed system logs

@@ -1,0 +1,20 @@
+# Task 14 - Linux Server Hardening & Secure Configuration
+
+## Objective
+To secure a Linux system using basic hardening techniques.
+
+## Tasks Performed
+- Updated system packages
+- Disabled root login
+- Enabled firewall
+- Reviewed services and ports
+- Checked file permissions
+- Reviewed logs
+
+## Deliverables
+- Linux Hardening Checklist
+- Security Configuration Summary
+- Screenshots of implementation
+
+## Outcome
+Improved security posture of the Linux system against common attacks.
